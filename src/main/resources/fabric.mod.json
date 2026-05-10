@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "lumen",
+  "version": "${version}",
+  "name": "Lumen",
+  "description": "High-performance LOD terrain rendering mod.",
+  "authors": ["Jules"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["me.jules.lumen.Lumen"],
+    "client": ["me.jules.lumen.client.LumenClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
